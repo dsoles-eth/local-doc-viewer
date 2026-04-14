@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "local-doc-viewer"
+version = "0.1.0"
+description = "A desktop application that renders and navigates local project documentation with a modern, browser-like interface without requiring an external browser."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+keywords = ["rust", "tauri", "serde", "pulldown-cmark", "tokio"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/{GITHUB_USERNAME}/local-doc-viewer"
